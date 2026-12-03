@@ -142,7 +142,7 @@ header{background:var(--sand);position:sticky;top:env(safe-area-inset-top,0px);z
 /* About */
 .about{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:center}
 @media (max-width:700px){.about{grid-template-columns:1fr;gap:22px}}
-.photo{width:240px;max-width:100%;aspect-ratio:1;border-radius:24px;background:var(--sage);display:grid;place-items:center;font-family:var(--display);font-size:64px;color:var(--teal)}
+.photo{display:block;width:240px;max-width:100%;height:auto;aspect-ratio:1;border-radius:24px;background:var(--sage);object-fit:cover}
 .about h2{text-align:left}
 .about .role{color:var(--poppy-ink);font-weight:700;margin-top:8px}
 .about p.body{color:var(--muted);margin-top:14px;max-width:60ch}
@@ -284,7 +284,7 @@ footer a:hover{color:var(--teal)}
 
   <section class="section" id="about" style="padding-top:8px">
     <div class="wrap about">
-      <div class="photo" role="img" aria-label="Photo of Aidan Teeger to come">AT</div>
+      <img class="photo" src="assets/aidan-teeger.jpg" alt="Aidan Teeger, founder of HoundPoint Search" width="240" height="240" loading="lazy">
       <div>
         <h2>Aidan Teeger</h2>
         <p class="role">Founder, HoundPoint Search</p>
