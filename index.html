@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HoundPoint Search</title>
-<meta name="description" content="HoundPoint Search places early-career data, analytics and machine learning talent with venture-backed startups and scale-ups across California. No fee unless you hire.">
+<title>HoundPoint Search | Engineering and data recruiting for California startups</title>
+<meta name="description" content="HoundPoint Search helps California startups hire the engineers, analysts and data scientists who move a young company forward. No fee unless you hire.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:title" content="HoundPoint Search">
-<meta property="og:description" content="Early-career data, analytics and ML recruiting for California startups. No fee unless you hire.">
+<meta property="og:description" content="Engineering, data and machine learning recruiting for California startups. No fee unless you hire.">
 <meta property="og:image" content="https://www.houndpointsearch.com/assets/og-image.png">
 <meta property="og:url" content="https://www.houndpointsearch.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -73,7 +73,7 @@ header{background:var(--sand);position:sticky;top:env(safe-area-inset-top,0px);z
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%, rgba(255,255,255,.08), transparent 60%)}
 .hero .trail{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.55}
 .hero .wrap{position:relative}
-.hero h1{font-size:clamp(42px,6vw,72px);max-width:13ch;margin:0}
+.hero h1{font-size:clamp(42px,6vw,72px);max-width:15ch;margin:0}
 .hero h1 em{font-family:var(--italic);font-style:italic;font-weight:500;color:var(--sand)}
 .dot{color:var(--poppy)}
 .hero p{color:#d3dfe2;max-width:46ch;margin:26px 0 0;font-size:clamp(19px,2.2vw,21px)}
@@ -90,6 +90,7 @@ header{background:var(--sand);position:sticky;top:env(safe-area-inset-top,0px);z
 /* Specialisms */
 .section{padding-block:88px}
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.cards+.lede{margin-top:34px}
 @media (max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.cards{grid-template-columns:1fr}.card{min-height:0}.card h3{margin-top:22px}}
 .card{border-radius:20px;padding:26px 24px 24px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;color:#fff}
@@ -191,8 +192,8 @@ footer a:hover{color:var(--teal)}
     <div class="ground" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div class="copy">
-      <h1>We find the data talent <em>others miss<span class="dot">.</span></em></h1>
-      <p>HoundPoint Search places early-career data analysts, analytics engineers, data scientists and machine learning engineers with startups and scale-ups across California. You pay nothing unless you hire.</p>
+      <h1>We find the people who <em>move startups forward<span class="dot">.</span></em></h1>
+      <p>HoundPoint Search helps California startups reach their next stage through the right hires. We find and assess the engineers, analysts and data scientists who build early teams. You pay nothing unless you hire.</p>
       <div class="ctas">
         <a class="pill pill-fill" href="#employers">For employers</a>
         <a class="pill pill-line-light" href="#candidates">For candidates</a>
@@ -213,23 +214,24 @@ footer a:hover{color:var(--teal)}
   <section class="section center" id="roles">
     <div class="wrap">
       <h2>Who we place</h2>
-      <p class="lede">One specialism, done properly. Early-career data talent already proven on the job, for venture-backed companies anywhere in California.</p>
+      <p class="lede">The early hires that shape a company. Engineers, analysts and data scientists who have already proven themselves on the job, for startups anywhere in California.</p>
       <div class="cards" style="text-align:left">
-        <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><h3>Data analytics</h3><p>Data analysts, product analysts and business intelligence analysts.</p></div></div>
-        <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="17" r="2"/><circle cx="12" cy="8" r="2"/><circle cx="18" cy="13" r="2"/><path d="M4 21l16-16"/></svg></div><div><h3>Data science</h3><p>Data scientists, decision scientists and experimentation analysts.</p></div></div>
-        <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="5" rx="7" ry="2.5"/><path d="M5 5v7c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V5M5 12v7c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-7"/></svg></div><div><h3>Data engineering</h3><p>Data engineers and analytics engineers.</p></div></div>
-        <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 6.5l10 5M7 17.5l10-5"/></svg></div><div><h3>Machine learning</h3><p>Machine learning engineers and applied scientists.</p></div></div>
+        <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></div><div><h3>Software engineering</h3><p>Founding engineers and full stack, backend and frontend engineers.</p></div></div>
+        <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><h3>Data and analytics</h3><p>Data analysts, product analysts, analytics engineers and data engineers.</p></div></div>
+        <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 6.5l10 5M7 17.5l10-5"/></svg></div><div><h3>Data science and machine learning</h3><p>Data scientists, machine learning engineers and applied scientists.</p></div></div>
+        <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h5v-5h5v-5h5V5h3"/></svg></div><div><h3>Senior and lead hires</h3><p>Staff and lead engineers, engineering managers and first heads of data.</p></div></div>
       </div>
+      <p class="lede">Hiring for a technical role that is not listed here? <a href="#contact" style="color:var(--teal);font-weight:700">Tell us about it</a> and we will say plainly whether we can help.</p>
     </div>
   </section>
 
   <section class="section" id="employers" style="padding-top:20px">
     <div class="wrap two">
       <div>
-        <h2>A shortlist judged by someone who knows the work</h2>
-        <p class="lede">Most recruiters match keywords on a resume. We assess data and machine learning candidates on the skills your role needs, so everyone you meet is worth your time.</p>
+        <h2>A shortlist worth your time</h2>
+        <p class="lede">Founders cannot afford interviews that go nowhere. We look past the resume at what each candidate has built and delivered, so everyone you meet is a real contender.</p>
         <ul class="ticks">
-          <li>We learn the role properly before we search</li>
+          <li>We learn the role and the stage of your company before we search</li>
           <li>We handle the process from first call to start date</li>
           <li>We tell candidates the truth about the opportunity</li>
           <li>We only put forward people we would hire ourselves</li>
@@ -237,8 +239,8 @@ footer a:hover{color:var(--teal)}
         <div style="margin-top:30px"><a class="pill pill-fill" href="#contact">Start a search</a></div>
       </div>
       <ol class="steps">
-        <li><div><h3>Brief</h3><p>A short call to understand the role, the team and what good looks like.</p></div></li>
-        <li><div><h3>Search</h3><p>We go beyond job boards, using alumni networks and data to find candidates others miss.</p></div></li>
+        <li><div><h3>Brief</h3><p>A short call to understand the role, the team and where the company is heading.</p></div></li>
+        <li><div><h3>Search</h3><p>We go beyond job boards, using data, alumni networks and direct outreach to find people others miss.</p></div></li>
         <li><div><h3>Shortlist</h3><p>A small set of assessed candidates, each with a clear note on their skills and fit.</p></div></li>
         <li><div><h3>Hire</h3><p>You only pay once your new hire starts, and every placement carries our 90-day guarantee.</p></div></li>
       </ol>
@@ -251,13 +253,13 @@ footer a:hover{color:var(--teal)}
     </svg>
     <div class="wrap">
       <div class="why-top">
-        <h2>Built for <em>data</em> hiring<span class="dot">.</span></h2>
-        <p>Data and machine learning roles are hard to assess from a resume. A focused specialist recruiter who understands the work saves your team hours of interviews that go nowhere.</p>
+        <h2>Built to <em style="white-space:nowrap">level up</em> <span style="white-space:nowrap">your team<span class="dot">.</span></span></h2>
+        <p>An early hire shapes everything that follows. The right person raises the standard for the whole team. We help you find that person and avoid the hires that cost you months.</p>
       </div>
       <div class="why-grid">
         <div><h3>Technical judgment</h3><p>Founded by a business analytics graduate who understands SQL, Python, statistics and machine learning.</p></div>
-        <div><h3>Close to early talent</h3><p>A UCLA and UC San Diego alumnus based in San Luis Obispo, with a network of graduates now a few years into their careers.</p></div>
-        <div><h3>Focused and personal</h3><p>One specialism and a small number of searches at a time, so every client gets real attention.</p></div>
+        <div><h3>Talent others miss</h3><p>We look past the obvious profiles, drawing on UCLA and UC San Diego networks and careful research to find people who are not on every recruiter's list.</p></div>
+        <div><h3>Founder to founder</h3><p>HoundPoint is a young company too. We know what rides on an early hire, and we take on a small number of searches at a time so each one gets real attention.</p></div>
       </div>
     </div>
   </section>
@@ -267,7 +269,7 @@ footer a:hover{color:var(--teal)}
       <div class="cand">
         <div>
           <h2>For candidates, always free</h2>
-          <p class="lede">Early in a career in data or machine learning and ready for a growing California company? We'd like to hear from you.</p>
+          <p class="lede">An engineer, analyst or data scientist ready to build something at a growing California startup? We'd like to hear from you.</p>
           <ul class="ticks">
             <li>Roles at startups and scale-ups across California</li>
             <li>Honest feedback and help preparing for interviews</li>
@@ -287,9 +289,9 @@ footer a:hover{color:var(--teal)}
       <img class="photo" src="assets/aidan-teeger.jpg" alt="Aidan Teeger, founder of HoundPoint Search" width="240" height="240" loading="lazy">
       <div>
         <h2>Aidan Teeger</h2>
-        <p class="role">Founder, HoundPoint Search</p>
-        <p class="body">Aidan founded HoundPoint Search to connect talented early-career data people with the startups that need them. He holds an MS in Business Analytics from the Rady School of Management at UC San Diego and a BA from UCLA, and brings an analyst's eye to every search.</p>
-        <p class="body">HoundPoint Search is based in San Luis Obispo and works with employers across California.</p>
+        <p class="role">Founder and Data Analytics Lead, HoundPoint Search</p>
+        <p class="body">Aidan founded HoundPoint Search to help California startups hire the people who move them forward. He holds an MS in Business Analytics from the Rady School of Management at UC San Diego and a BA from UCLA, and brings an analyst's eye to every search.</p>
+        <p class="body">HoundPoint began with data and analytics hiring and now works across engineering, data and machine learning. It is based in San Luis Obispo and works with employers across California.</p>
       </div>
     </div>
   </section>
