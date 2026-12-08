@@ -150,13 +150,30 @@ header{background:var(--sand);position:sticky;top:env(safe-area-inset-top,0px);z
 
 /* Contact */
 .contact-card{background:var(--card);border-radius:28px;padding:56px 48px;position:relative;overflow:hidden;border:1px solid var(--line)}
-.contact-card .trail{position:absolute;right:0;top:0;height:100%;width:55%;pointer-events:none}
+.contact-card .trail{position:absolute;left:0;bottom:0;width:46%;height:170px;pointer-events:none}
 .contact-card>*:not(.trail){position:relative}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.contact-grid>*{min-width:0}
 .contact-card h2{max-width:14ch}
 .contact-card p{color:var(--muted);max-width:46ch;margin-top:16px}
-.contact-card .mail{display:inline-block;margin-top:26px;font-family:var(--display);font-size:clamp(22px,3.2vw,30px);color:var(--teal);text-decoration:none;border-bottom:3px solid var(--poppy);word-break:break-word}
-.contact-card .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-@media (max-width:640px){.contact-card{padding:32px 24px}.contact-card .trail{opacity:.4;width:100%}}
+.contact-card .or{margin-top:34px;font-weight:700;color:var(--teal)}
+.contact-card .mail{display:inline-block;margin-top:6px;font-family:var(--display);font-size:clamp(17px,2.2vw,26px);color:var(--teal);text-decoration:none;border-bottom:3px solid var(--poppy);word-break:break-word}
+.form{display:grid;gap:16px}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:block;font-weight:700;font-size:16px;color:var(--teal)}
+.form label small{font-weight:400;font-size:15px;color:var(--muted)}
+.form input,.form select,.form textarea{display:block;width:100%;margin-top:6px;font:inherit;font-weight:400;font-size:17px;color:var(--text);background:var(--sand);border:1.5px solid var(--line);border-radius:12px;padding:11px 14px}
+.form select{height:49px}
+.form textarea{min-height:132px;resize:vertical;line-height:1.45}
+.form input:focus,.form select:focus,.form textarea:focus{outline:3px solid var(--poppy);outline-offset:1px;border-color:var(--teal)}
+.form button{justify-self:start;cursor:pointer;-webkit-appearance:none;appearance:none}
+.form button[disabled]{opacity:.6;cursor:default;transform:none}
+.form .status{margin-top:0;max-width:none;font-weight:700;color:var(--teal)}
+.form .status.bad{color:#9a3b16}
+@media (max-width:880px){.contact-grid{grid-template-columns:1fr;gap:34px}.contact-card .trail{display:none}}
+@media (max-width:640px){.contact-card{padding:32px 24px}}
+@media (max-width:520px){.form .row{grid-template-columns:1fr}}
+@media (max-width:360px){.contact-card .mail{font-size:15px}}
 
 footer{border-top:1px solid var(--line);padding-block:26px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
@@ -207,7 +224,7 @@ footer a:hover{color:var(--teal)}
     <div class="wrap strip-grid">
       <div class="chip"><b>$0</b><span>No fee unless you hire</span></div>
       <div class="chip"><b>1st</b><span>Reduced fee on your first hire with us</span></div>
-      <div class="chip"><b>90</b><span>Day replacement guarantee on every placement</span></div>
+      <div class="chip"><b>90</b><span>Day guarantee on every placement</span></div>
     </div>
   </div>
 
@@ -216,7 +233,7 @@ footer a:hover{color:var(--teal)}
       <h2>Who we place</h2>
       <p class="lede">The early hires that shape a company. Engineers, analysts and data scientists who have already proven themselves on the job, for startups anywhere in California.</p>
       <div class="cards" style="text-align:left">
-        <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></div><div><h3>Software engineering</h3><p>Founding engineers and full stack, backend and frontend engineers.</p></div></div>
+        <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></div><div><h3>Engineering</h3><p>Founding, full stack and backend engineers, plus embedded, firmware and hardware engineers.</p></div></div>
         <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><h3>Data and analytics</h3><p>Data analysts, product analysts, analytics engineers and data engineers.</p></div></div>
         <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 6.5l10 5M7 17.5l10-5"/></svg></div><div><h3>Data science and machine learning</h3><p>Data scientists, machine learning engineers and applied scientists.</p></div></div>
         <div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EE9B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h5v-5h5v-5h5V5h3"/></svg></div><div><h3>Senior and lead hires</h3><p>Staff and lead engineers, engineering managers and first heads of data.</p></div></div>
@@ -299,16 +316,37 @@ footer a:hover{color:var(--teal)}
   <section class="section" id="contact" style="padding-top:8px">
     <div class="wrap">
       <div class="contact-card">
-        <svg class="trail" viewBox="0 0 600 400" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M620 380 C 520 330, 540 220, 440 210 S 300 120, 330 20" fill="none" stroke="#EE9B45" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round" opacity=".7"/>
-          <circle cx="330" cy="22" r="7" fill="#EE9B45"/>
+        <svg class="trail" viewBox="0 0 500 170" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M-20 150 C 58 70, 142 160, 225 112 S 342 40, 392 84" fill="none" stroke="#EE9B45" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round" opacity=".7"/>
+          <circle cx="393" cy="85" r="7" fill="#EE9B45"/>
         </svg>
-        <h2>Tell us who you're looking for</h2>
-        <p>Share a little about the role and we'll come back to you within one business day.</p>
-        <a class="mail" href="mailto:aidan@houndpointsearch.com">aidan@houndpointsearch.com</a>
-        <div class="ctas">
-          <a class="pill pill-fill" href="mailto:aidan@houndpointsearch.com?subject=Hiring%20enquiry">Start a search</a>
-          <a class="pill pill-line" href="mailto:aidan@houndpointsearch.com?subject=Candidate%20introduction">Find a role</a>
+        <div class="contact-grid">
+          <div>
+            <h2>Tell us who you're looking for</h2>
+            <p>Share a little about the role and we'll come back to you within one business day.</p>
+            <p class="or">Prefer email?</p>
+            <a class="mail" href="mailto:aidan@houndpointsearch.com">aidan@houndpointsearch.com</a>
+          </div>
+          <form class="form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="0a005b88-42f7-4208-9a17-6ba3587e1fa7">
+            <input type="hidden" name="subject" value="Website enquiry">
+            <input type="hidden" name="from_name" value="HoundPoint website">
+            <div class="row">
+              <label>Name<input type="text" name="name" autocomplete="name" required></label>
+              <label>Email<input type="email" name="email" autocomplete="email" required></label>
+            </div>
+            <div class="row">
+              <label>Company <small>(optional)</small><input type="text" name="company" autocomplete="organization"></label>
+              <label>I am<select name="enquiry">
+                <option>Hiring for a role</option>
+                <option>Looking for a role</option>
+                <option>Getting in touch about something else</option>
+              </select></label>
+            </div>
+            <label>Message<textarea name="message" rows="5" required></textarea></label>
+            <button class="pill pill-fill" type="submit">Send message</button>
+            <p class="status" role="status" aria-live="polite" hidden></p>
+          </form>
         </div>
       </div>
     </div>
@@ -325,5 +363,26 @@ footer a:hover{color:var(--teal)}
     </nav>
   </div>
 </footer>
+<script>
+(function(){
+  var f=document.getElementById('contact-form');
+  if(!f||!window.fetch||!window.FormData) return;
+  var s=f.querySelector('.status'), b=f.querySelector('button');
+  function show(text,bad){s.textContent=text;s.className='status'+(bad?' bad':'');s.hidden=false}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d={};
+    new FormData(f).forEach(function(v,k){d[k]=v});
+    var kind=d.enquiry==='Hiring for a role'?'Hiring enquiry':d.enquiry==='Looking for a role'?'Candidate introduction':'Website enquiry';
+    d.subject=kind+' from '+d.name;
+    b.disabled=true;b.textContent='Sending';s.hidden=true;
+    fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
+      .then(function(r){if(!r.ok) throw new Error('send failed');return r.json()})
+      .then(function(){f.reset();show('Thank you. Your message is on its way and we will come back to you within one business day.',false)})
+      .catch(function(){show('Sorry, that did not send. Please email aidan@houndpointsearch.com instead.',true)})
+      .then(function(){b.disabled=false;b.textContent='Send message'});
+  });
+})();
+</script>
 </body>
 </html>
